@@ -23,6 +23,26 @@ def fetch(url):
     return subprocess.run(["curl", "-sL", "-A", UA, url], capture_output=True, text=True, check=True).stdout
 
 
+def fetch_share(url):
+    """Newer share pages no longer embed the turbo-stream; the backend share API returns the same JSON."""
+    cid = url.rstrip("/").rsplit("/", 1)[-1]
+    data = fetch(f"https://chatgpt.com/backend-api/share/{cid}")
+    d = json.loads(data)
+    if not isinstance(d, dict) or "mapping" not in d:
+        raise ValueError(f"no conversation in backend share API for {url}")
+    return d
+
+
+def load(url):
+    try:
+        d = decode(fetch(url))
+        if d:
+            return d
+    except Exception:
+        pass
+    return fetch_share(url)
+
+
 def decode(html):
     """Share pages embed a turbo-stream (flat array with index references) in streamController.enqueue calls."""
     s = "".join(json.loads(c) for c in re.findall(r'streamController\.enqueue\((".*?")\);', html, re.S))
@@ -103,7 +123,7 @@ def main():
     mds = []
     for url in urls:
         result = {}
-        t = threading.Thread(target=lambda: result.update(d=decode(fetch(url))))
+        t = threading.Thread(target=lambda: result.update(d=load(url)))
         t.start()
         t.join()
         mds.append(to_markdown(result["d"], url))
