@@ -1,0 +1,149 @@
+{
+  "slug": "hearth",
+  "title": "Hearth",
+  "artist": "Miró Quartet",
+  "artist_zh": "米罗四重奏",
+  "performers": "Daniel Ching, violin · William Fedkenheuer, violin · John Largess, viola · Joshua Gindele, cello",
+  "label": "Pentatone",
+  "released": "2025-11-28",
+  "md_mode": "SP Stereo",
+  "recorded": "2026.02",
+  "total": "67:49",
+  "cover": "cover.jpg",
+  "intro": "米罗四重奏在 Pentatone 出版的节日专辑，也是乐团成立三十年的纪念。十五首圣诞与冬日歌曲，每一首交给一位当代作曲家：歌由作曲家自己选，改编方式也由自己定，并通过音乐分享一段属于自己的节日记忆。曲目从耳熟能详的颂歌（In Dulci Jubilo、The First Noël、Jingle Bells）出发，一路走向越来越个人化、越来越当代的写法；终曲是 Hyung-ki Joo 把几十首圣诞歌拼成的一首幻想曲。开头几首熟悉有序，之后需要花点力气去听——这是专辑有意安排的路线。",
+  "credits": [
+    "Daniel Ching — violin",
+    "William Fedkenheuer — violin",
+    "John Largess — viola",
+    "Joshua Gindele — cello",
+    "Clarice Assad (1) · Kevin Puts (2) · Michi Wiancko (3) · Reena Esmail (4) · Karl Mitze (5) · Sam Lipman (6) · Alex Berko (7) · Anna Clyne (8) · Jeff Scott (9) · Gabriel Kahane (10) · Michael Begay (11) · Paola Prestini (12) · Derrick Skye (13) · Joel Love (14) · Hyung-ki Joo (15) — 作曲 / 改编"
+  ],
+  "tracks": [
+    {
+      "n": 1,
+      "title": "In Dulci Jubilo",
+      "time": "3:23",
+      "credit": "Clarice Assad 改编 · 原曲：14 世纪德国传统颂歌",
+      "note": "老颂歌配上一点摇摆：Assad 保留了清晰的旋律线，中声部加入微妙的切分和和声转折。留意大提琴和中提琴的节奏型，教堂里的歌摇身一变成了客厅里的歌。"
+    },
+    {
+      "n": 2,
+      "title": "The First Noël",
+      "time": "3:02",
+      "credit": "Kevin Puts 改编 · 原曲：英国传统颂歌（1823 年首次刊印）",
+      "note": "普利策奖得主 Kevin Puts 写得很“会唱”，整体保守，和声是温暖的晚期浪漫主义。当成弦乐合唱来听：跟着第一小提琴哼主旋律，看低声部怎么一次次把你带回主和弦。"
+    },
+    {
+      "n": 3,
+      "title": "Jingle Bells",
+      "time": "3:32",
+      "credit": "Michi Wiancko 改编 · 原曲：James Lord Pierpont（1857）",
+      "note": "原曲太熟，Wiancko 故意把它打碎：有些地方突然变成近乎极简主义的重复音型，像用弦乐模拟雪橇的颠簸。试着抓住哪一句还是原曲，哪一句已经不是。"
+    },
+    {
+      "n": 4,
+      "title": "I Wonder as I Wander",
+      "time": "3:17",
+      "credit": "Reena Esmail 改编 · 原曲：阿巴拉契亚民歌，John Jacob Niles 改编（1933）",
+      "note": "Esmail 把自己熟悉的印度古典乐语汇放进这首阿巴拉契亚民歌：滑音、长音、拉格式的装饰，旋律被拉得很柔软。当成“拉格版圣诞歌”听，留意第一小提琴的唱腔和下面三个声部持续不断的底色。"
+    },
+    {
+      "n": 5,
+      "title": "Deck the Halls",
+      "time": "5:04",
+      "credit": "Karl Mitze 改编 · 原曲：威尔士传统曲调《Nos Galan》",
+      "note": "Mitze 把它写成了有室内乐游戏味道的一首：主题在四个声部之间不停传递，像丢手绢。刻意去追踪主题此刻在谁手里；节奏上还有点民谣提琴的野气。"
+    },
+    {
+      "n": 6,
+      "title": "Ma'oz Tzur (Rock of Ages)",
+      "time": "5:12",
+      "credit": "Sam Lipman 改编 · 原曲：传统希伯来赞美诗（词 13 世纪，曲 17 世纪德文源）",
+      "note": "光明节赞歌，中文常译“磐石之歌”。听它怎么从带祈祷意味的慢段，一点点变成有舞蹈感的段落；低音弦的重音很关键。"
+    },
+    {
+      "n": 7,
+      "title": "In the Bleak Midwinter",
+      "time": "5:10",
+      "credit": "Alex Berko 改编 · 原诗 Christina Rossetti（1872），曲 Gustav Holst（1906）",
+      "note": "Holst 的名曲，本来就很静。Berko 让和声非常透明，像四重奏在一块冰面上缓缓移动。别盯着旋律，关注和声色彩的变化——每一次转向，情绪都跟着变。"
+    },
+    {
+      "n": 8,
+      "title": "Mother's Lullaby",
+      "time": "5:28",
+      "credit": "Anna Clyne 改编 · 取材自英国传统颂歌《Coventry Carol》",
+      "note": "Anna Clyne 把《Coventry Carol》改题写成这首摇篮曲。开头温柔，中段出现不协和音和强烈的动态对比，好像孩子的哭闹、母亲的焦虑，结尾又慢慢安定下来。这一首往往是“开始要花点力气”的起点。"
+    },
+    {
+      "n": 9,
+      "title": "Wexford Carol (Carúl Loch Garman)",
+      "time": "5:59",
+      "credit": "Jeff Scott 改编 · 原曲：爱尔兰传统颂歌",
+      "note": "爱尔兰颂歌。Jeff Scott 是管乐五重奏 Imani Winds 的圆号手、作曲家，擅长爵士与灵歌。这里的律动很细微，可以用脚轻轻打拍子；中间有些段落像慢速的灵歌，听中提琴和大提琴的低音走动。"
+    },
+    {
+      "n": 10,
+      "title": "halfspent (lo, how a rose…)",
+      "time": "4:46",
+      "credit": "Gabriel Kahane 改编 · 原曲：《Es ist ein Ros entsprungen》（16 世纪德国颂歌，Michael Praetorius 和声 1609）",
+      "note": "Kahane 把它写成半梦半醒的回忆：先找出原歌旋律出现的几处清晰片段，其余时间都在围绕这些片段打散、回想、变形。适合闭上眼睛，当成一段流动的记忆来听。"
+    },
+    {
+      "n": 11,
+      "title": "O Come, All Ye Faithful",
+      "time": "2:44",
+      "credit": "Michael Begay 改编 · 原曲：传为 John Francis Wade（18 世纪）",
+      "note": "纳瓦霍族作曲家 Begay 的改编里有悬空的节奏和呼喊式的动机。留意节奏：有些小节像被拉长了，旋律总像在伸手够一个到不了的终点。"
+    },
+    {
+      "n": 12,
+      "title": "Dejlig er Den Himmel Blå (Oh How Beautiful the Sky)",
+      "time": "4:45",
+      "credit": "Paola Prestini 改编 · 原曲：词 N.F.S. Grundtvig（1810），曲 Jacob Gerhard Meidell（1842）",
+      "note": "丹麦赞美诗，题名意思是“天空多么美丽”。Prestini 写得有电影感和宇宙感：高把位长音、缓慢移动的和声。把注意力放在音色上——弱弓、泛音、极高音，像夜空中不同亮度的星光。"
+    },
+    {
+      "n": 13,
+      "title": "We Three",
+      "time": "3:53",
+      "credit": "Derrick Skye 改编 · 取材自 John Henry Hopkins Jr.（1857）的《We Three Kings》",
+      "note": "Skye 把不规则的重音、亚述式旋律装饰和西非节奏分层编在一起。先放弃跟着唱，只听节奏层：大提琴与中提琴打底，小提琴在上面拉出即兴感很强的线条。"
+    },
+    {
+      "n": 14,
+      "title": "Silent Night",
+      "time": "3:08",
+      "credit": "Joel Love 改编 · 原曲：Franz Xaver Gruber 曲、Joseph Mohr 词（1818）",
+      "note": "极简而纯粹，恢复了安静的合唱氛围。注意他们怎么控制最弱的音，以及每句结束时那一口“呼吸”，像真正的合唱团。"
+    },
+    {
+      "n": 15,
+      "title": "Songs of Christmas Past",
+      "time": "8:24",
+      "credit": "Hyung-ki Joo 改编（Igudesman & Joo 的 Joo）",
+      "note": "终曲，也是最“拼贴”的一首：几十首圣诞歌被 Hyung-ki Joo 拼成一首幻想曲，从《哈利路亚》到《Joy to the World》《Deck the Halls》，再到《胡桃夹子》和《Silent Night》，常常几首叠在一起，结尾是明显的柴可夫斯基玩笑。第一次听只管认歌，第二次再听结构。"
+    }
+  ],
+  "essays": [
+    {
+      "h": "米罗四重奏",
+      "p": "米罗四重奏（Miró Quartet）1995 年由奥伯林音乐学院的四名学生组建；1997 年成员调整后，固定为今天的四人：Daniel Ching、William Fedkenheuer（小提琴）、John Largess（中提琴）、Joshua Gindele（大提琴）。乐团以得州奥斯汀为家，长期担任得克萨斯大学奥斯汀分校的驻团四重奏。1998 年赢得班夫国际弦乐四重奏比赛，2000 年获 Naumburg 室内乐奖，2005 年成为第一支获得 Avery Fisher Career Grant 的弦乐四重奏。2025 年是乐团成立三十周年；《Hearth》在这一年发行，是他们在 Pentatone 继《Ginastera String Quartets》（2025）、《Home》（2024）、《Beethoven Complete String Quartets》（2021）之后的又一张唱片。"
+    },
+    {
+      "h": "十五位作曲家，十五段节日记忆",
+      "p": "中提琴手 John Largess 在唱片册子里写道：「我们请每一位作曲家朋友，任选一首节日歌曲，用任何他们认为适合弦乐四重奏的方式改编，并通过音乐分享一段属于个人的记忆。」于是十五首曲子由十五位作曲家执笔，从 Clarice Assad、Kevin Puts、Michi Wiancko、Reena Esmail、Karl Mitze、Sam Lipman、Alex Berko、Anna Clyne、Jeff Scott、Gabriel Kahane、Michael Begay、Paola Prestini、Derrick Skye、Joel Love 到 Hyung-ki Joo。原曲来自世界各地：德国、英国、威尔士、阿巴拉契亚、爱尔兰、丹麦，还有希伯来光明节赞歌。曲目的顺序也有设计：前五首大多还能跟着哼，和声也相对传统；从中间开始，作曲家各自的背景、节奏和音色一样样加进来；最后三首收束——Derrick Skye 的节奏实验、Joel Love 极静的《Silent Night》，再到 Hyung-ki Joo 的大拼贴。开头觉得熟悉有序、后面需要花点力气，并不是听错了，而是这张专辑本来就这么安排的。"
+    },
+    {
+      "h": "怎么听这张专辑",
+      "p": "第一遍可以不分析，只是从头到尾放一遍：不记笔记、不看曲目，只留意哪几首让自己自然跟着哼，哪几首让自己心里有点紧张。听完可以记一下：容易、中等、难。第二遍按“传统到实验”的线索分三组听：1–5 首抓旋律与和声，感受从教堂到客厅的过渡；6–12 首留意每首曲子的来处，以及作曲家各自带进来的东西——印度、亚述、西非、爱尔兰；13–15 首是总结，想象一个晚上从街上的商场、教堂一路走回家里的炉火边。第三遍挑两三首做“显微镜”：在《I Wonder as I Wander》里划出原歌、印度式装饰加强、张力最大处；在《Mother's Lullaby》里记下每次和声骤变时自己的感受；在《Songs of Christmas Past》里数一数能认出几首歌。听不进去的先放一放，过些日子换个时间、换个心情再听，往往会突然听进去。"
+    },
+    {
+      "h": "一年之后",
+      "p": "这张 MD 是 2026 年 2 月录的。到 2026 年 12 月 26 日重新把它从盒子里拿出来听，中间隔了将近一年。一年里 AI 的进展很快：同样的问题，去年问和今年问，得到的回答已经不一样。可这张小小的实体唱片没有变，它还在原来的盒子里；按下播放键，声音还是从前的声音，和它一起被叫起来的还有当时的记忆。实体物件能给的，是这种可以反复回去的时间。这一次的曲目导听，是先向 GPT 问出来的；网页，是由 Claude 整理并发布的。一个负责回答，一个负责整理与公开。技术和人文并不冲突：它们让“坐下来，把一张 MD 从头到尾听完”这件事更容易发生。旧的东西并没有因此褪色，反而被重新照亮。"
+    }
+  ],
+  "design_files": [
+    "Hearth 米罗四重奏.ai"
+  ]
+}
